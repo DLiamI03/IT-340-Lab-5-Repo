@@ -478,3 +478,123 @@ tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
 /dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
 tmpfs           1.7G  8.0K  1.7G   1% /tmp
 tmpfs           339M  112K  338M   1% /run/user/1000
+==============
+Date: Fri Mar 13 20:57:01 EDT 2026
+--Uptime--
+ 20:57:01 up  1:12,  1 user,  load average: 0.22, 0.28, 0.27
+--Memory Usage--
+               total        used        free      shared  buff/cache   available
+Mem:         3462240     1865780      219488       59684     1401716     1596460
+Swap:        3310588       71776     3238812
+--Disk Usage--
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           677M  1.9M  675M   1% /run
+/dev/nvme0n1p2   19G  9.6G  8.1G  55% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+efivarfs        256K   34K  223K  14% /sys/firmware/efi/efivars
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+tmpfs           1.7G  8.0K  1.7G   1% /tmp
+tmpfs           339M  112K  338M   1% /run/user/1000
+==============
+Date: Fri Mar 13 20:58:02 EDT 2026
+--Uptime--
+ 20:58:02 up  1:13,  1 user,  load average: 0.08, 0.23, 0.25
+--Memory Usage--
+               total        used        free      shared  buff/cache   available
+Mem:         3462240     1872232      212960       59824     1401940     1590008
+Swap:        3310588       71776     3238812
+--Disk Usage--
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           677M  1.9M  675M   1% /run
+/dev/nvme0n1p2   19G  9.6G  8.1G  55% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+efivarfs        256K   34K  223K  14% /sys/firmware/efi/efivars
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+tmpfs           1.7G  8.0K  1.7G   1% /tmp
+tmpfs           339M  112K  338M   1% /run/user/1000
+==============
+Date: Fri Mar 13 20:59:01 EDT 2026
+--Uptime--
+ 20:59:01 up  1:14,  1 user,  load average: 0.07, 0.20, 0.24
+--Memory Usage--
+               total        used        free      shared  buff/cache   available
+Mem:         3462240     1916524      257276       64316     1289008     1545716
+Swap:        3310588       70616     3239972
+--Disk Usage--
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           677M  1.9M  675M   1% /run
+/dev/nvme0n1p2   19G  9.7G  8.0G  55% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+efivarfs        256K   34K  223K  14% /sys/firmware/efi/efivars
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+tmpfs           1.7G  4.0M  1.7G   1% /tmp
+tmpfs           339M  112K  338M   1% /run/user/1000
+==============
+Date: Fri Mar 13 21:00:01 EDT 2026
+--Uptime--
+ 21:00:01 up  1:15,  1 user,  load average: 0.09, 0.18, 0.23
+--Memory Usage--
+               total        used        free      shared  buff/cache   available
+Mem:         3462240     1897912      274776       64324     1285932     1564328
+Swap:        3310588       70592     3239996
+--Disk Usage--
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           677M  1.9M  675M   1% /run
+/dev/nvme0n1p2   19G  9.7G  8.1G  55% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+efivarfs        256K   34K  223K  14% /sys/firmware/efi/efivars
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+tmpfs           1.7G  4.0M  1.7G   1% /tmp
+tmpfs           339M  112K  338M   1% /run/user/1000
+==============
+Date: Fri Mar 13 21:01:01 EDT 2026
+--Uptime--
+ 21:01:01 up  1:16,  1 user,  load average: 0.14, 0.17, 0.22
+--Memory Usage--
+               total        used        free      shared  buff/cache   available
+Mem:         3462240     1903884      266316       64812     1288140     1558356
+Swap:        3310588       70592     3239996
+--Disk Usage--
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           677M  1.9M  675M   1% /run
+/dev/nvme0n1p2   19G  9.7G  8.0G  55% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+efivarfs        256K   34K  223K  14% /sys/firmware/efi/efivars
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+tmpfs           1.7G  4.0M  1.7G   1% /tmp
+tmpfs           339M  112K  338M   1% /run/user/1000
+==============
+Date: Fri Mar 13 21:02:01 EDT 2026
+--Uptime--
+ 21:02:01 up  1:17,  1 user,  load average: 0.05, 0.14, 0.21
+--Memory Usage--
+               total        used        free      shared  buff/cache   available
+Mem:         3462240     1903720      267484       64812     1287012     1558520
+Swap:        3310588       70592     3239996
+--Disk Usage--
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           677M  1.9M  675M   1% /run
+/dev/nvme0n1p2   19G  9.7G  8.1G  55% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+efivarfs        256K   34K  223K  14% /sys/firmware/efi/efivars
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+tmpfs           1.7G  4.0M  1.7G   1% /tmp
+tmpfs           339M  112K  338M   1% /run/user/1000
